@@ -1,0 +1,43 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+  background: #f4f6f8;
+}
+
+h2 {
+  color: #2c3e50;
+}
+
+input, select, button {
+  width: 100%;
+  padding: 10px;
+  margin: 5px 0;
+}
+
+button {
+  background: #3498db;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background: white;
+  margin: 10px 0;
+  padding: 10px;
+  border-left: 5px solid gray;
+}
+
+.done {
+  opacity: 0.5;
+  text-decoration: line-through;
+}
